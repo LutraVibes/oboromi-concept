@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0e0e11;
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+  background: rgba(18, 18, 20, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero {
+  height: 100vh;
+  padding: 2rem;
+  background: radial-gradient(circle at top center, #1a1a1d 0%, #0e0e11 100%);
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  filter: drop-shadow(0 0 20px rgba(0, 174, 255, 0.2)) drop-shadow(0 0 15px rgba(255, 111, 0, 0.2));
+}
+
+.btn-outline-light.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  border-color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    width: 80px;
+  }
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+  .hero p {
+    font-size: 0.9rem;
+  }
+}
